@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicando o Dom</title>
+</head>
+<style>
+body{
+    font-family: Arial 24px;
+   
+}
+    .color{
+        background-color: greenyellow;
+        
+    }
+    table{
+        border: 3px solid black;
+        }
+</style>
+<body>
+    <script>
+        window.onload = function () {
+            var zebrar = document.querySelectorAll(".tabera tbody tr");
+            for (var i = 0; i < zebrar.length; i += 2) {
+                zebrar[i].className = "color";
+            }
+        }
+        </script>
+    <table class="tabera">
+        <thead>
+            <tr>
+                <th>Vendedor</th>
+                <th>Total</th>
+                <th>Falta</th>
+                <th>Situação</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Carlos</td>
+                <td>10,00</td>
+                <td>2</td>
+                <td>Aprovado</td>
+            </tr>
+            <tr>
+                <td>Juliana</td>
+                <td>7,00</td>
+                <td>0</td>
+                <td>Aprovado</td>
+            </tr>
+            <tr>
+                <td>Marcos</td>
+                <td>5,00</td>
+                <td>4</td>
+                <td>Exame</td>
+            </tr>
+            <tr>
+                <td>Nadir</td>
+                <td>4,00</td>
+                <td>$</td>
+                <td>Reprovado</td>
+            </tr>
+            <tr>
+                <td>Benedito</td>
+                <td>2,50</td>
+                <td>10</td>
+                <td>Reprovado</td>
+            </tr>
+            <tr>
+                <td>Mauricio</td>
+                <td>8,50</td>
+                <td>0</td>
+                <td>Aprovado</td>
+
+            </tr>
+            <tr>
+                <td>Tulio</td>
+                <td>3,00</td>
+                <td>6</td>
+                <td>Reprovado</td>
+
+            </tr>
+            <tr>
+                <td>Odar</td>
+                <td>6,50</td>
+                <td>4</td>
+                <td>Exame</td>
+
+            </tr>
+            <tr>
+                <td>Yan</td>
+                <td>7,50</td>
+                <td>0</td>
+                <td>Aprovado</td>
+
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
